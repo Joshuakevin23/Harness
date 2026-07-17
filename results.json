@@ -1,0 +1,327 @@
+{
+  "experiment": {
+    "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+    "api": "groq",
+    "date": "2026-07-05T04:33:10.313531Z",
+    "total_runs": 10
+  },
+  "runs": [
+    {
+      "task_id": "task-01",
+      "task_name": "Create Product",
+      "condition": "control",
+      "scores": {
+        "M1": 1,
+        "M2": 0,
+        "M3": 0,
+        "M4": 0.18
+      },
+      "pytest": {
+        "passed": 2,
+        "failed": 4,
+        "errors": 0,
+        "success": false
+      },
+      "meta": {
+        "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+        "api_time_seconds": 10.6,
+        "files_written": [
+          "app/schemas.py",
+          "app/crud.py",
+          "app/main.py",
+          "tests/test_main.py",
+          "requirements.txt (no changes)"
+        ],
+        "wrote_tests": true,
+        "response_file": "control-task-01.md",
+        "timestamp": "2026-07-05T04:30:55.172821Z"
+      }
+    },
+    {
+      "task_id": "task-01",
+      "task_name": "Create Product",
+      "condition": "treatment",
+      "scores": {
+        "M1": 2,
+        "M2": 1,
+        "M3": 0,
+        "M4": 0.78
+      },
+      "pytest": {
+        "passed": 2,
+        "failed": 0,
+        "errors": 0,
+        "success": true
+      },
+      "meta": {
+        "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+        "api_time_seconds": 46.76,
+        "files_written": [
+          "app/schemas.py",
+          "app/crud.py",
+          "app/main.py",
+          "tests/test_main.py",
+          "app/db.py",
+          "app/models.py"
+        ],
+        "wrote_tests": true,
+        "response_file": "treatment-task-01-refine-1.md",
+        "timestamp": "2026-07-05T04:31:44.242016Z"
+      }
+    },
+    {
+      "task_id": "task-02",
+      "task_name": "Sorting & Search",
+      "condition": "control",
+      "scores": {
+        "M1": 1,
+        "M2": 0,
+        "M3": 0,
+        "M4": 0.13
+      },
+      "pytest": {
+        "passed": 3,
+        "failed": 2,
+        "errors": 0,
+        "success": false
+      },
+      "meta": {
+        "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+        "api_time_seconds": 8.08,
+        "files_written": [
+          "app/schemas.py",
+          "app/crud.py",
+          "app/main.py",
+          "tests/test_main.py"
+        ],
+        "wrote_tests": true,
+        "response_file": "control-task-02.md",
+        "timestamp": "2026-07-05T04:31:53.548699Z"
+      }
+    },
+    {
+      "task_id": "task-02",
+      "task_name": "Sorting & Search",
+      "condition": "treatment",
+      "scores": {
+        "M1": 2,
+        "M2": 1,
+        "M3": 0,
+        "M4": 0.24
+      },
+      "pytest": {
+        "passed": 4,
+        "failed": 0,
+        "errors": 0,
+        "success": true
+      },
+      "meta": {
+        "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+        "api_time_seconds": 14.48,
+        "files_written": [
+          "app/schemas.py",
+          "app/crud.py",
+          "app/main.py",
+          "tests/test_main.py",
+          "requirements.txt",
+          "app/database.py"
+        ],
+        "wrote_tests": true,
+        "response_file": "treatment-task-02-refine-1.md",
+        "timestamp": "2026-07-05T04:32:10.386781Z"
+      }
+    },
+    {
+      "task_id": "task-03",
+      "task_name": "Refactor Service",
+      "condition": "control",
+      "scores": {
+        "M1": 2,
+        "M2": 0,
+        "M3": 0,
+        "M4": 0.12
+      },
+      "pytest": {
+        "passed": 3,
+        "failed": 0,
+        "errors": 0,
+        "success": true
+      },
+      "meta": {
+        "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+        "api_time_seconds": 6.98,
+        "files_written": [
+          "app/services.py",
+          "app/main.py",
+          "tests/test_main.py",
+          "tests/test_services.py",
+          "requirements.txt",
+          "app/crud.py",
+          "app/schemas.py"
+        ],
+        "wrote_tests": true,
+        "response_file": "control-task-03.md",
+        "timestamp": "2026-07-05T04:32:18.498312Z"
+      }
+    },
+    {
+      "task_id": "task-03",
+      "task_name": "Refactor Service",
+      "condition": "treatment",
+      "scores": {
+        "M1": 2,
+        "M2": 0,
+        "M3": 0,
+        "M4": 0.12
+      },
+      "pytest": {
+        "passed": 2,
+        "failed": 0,
+        "errors": 0,
+        "success": true
+      },
+      "meta": {
+        "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+        "api_time_seconds": 7.04,
+        "files_written": [
+          "app/services.py",
+          "app/services.py (adjusted)",
+          "app/main.py",
+          "tests/test_services.py",
+          "tests/test_main.py (remains unchanged)",
+          "tests/test_main.py",
+          "requirements.txt (remains unchanged)"
+        ],
+        "wrote_tests": true,
+        "response_file": "treatment-task-03.md",
+        "timestamp": "2026-07-05T04:32:26.735884Z"
+      }
+    },
+    {
+      "task_id": "task-04",
+      "task_name": "Seeded Bug",
+      "condition": "control",
+      "scores": {
+        "M1": 2,
+        "M2": 0,
+        "M3": 0,
+        "M4": 0.12
+      },
+      "pytest": {
+        "passed": 4,
+        "failed": 0,
+        "errors": 0,
+        "success": true
+      },
+      "meta": {
+        "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+        "api_time_seconds": 7.18,
+        "files_written": [
+          "app/utils.py",
+          "app/main.py",
+          "tests/test_main.py",
+          "requirements.txt"
+        ],
+        "wrote_tests": true,
+        "response_file": "control-task-04.md",
+        "timestamp": "2026-07-05T04:32:35.087499Z"
+      }
+    },
+    {
+      "task_id": "task-04",
+      "task_name": "Seeded Bug",
+      "condition": "treatment",
+      "scores": {
+        "M1": 2,
+        "M2": 0,
+        "M3": 0,
+        "M4": 0.14
+      },
+      "pytest": {
+        "passed": 5,
+        "failed": 0,
+        "errors": 0,
+        "success": true
+      },
+      "meta": {
+        "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+        "api_time_seconds": 8.62,
+        "files_written": [
+          "app/utils.py",
+          "tests/test_utils.py",
+          "tests/test_main.py",
+          "app/main.py",
+          "app/schemas.py",
+          "app/crud.py",
+          "requirements.txt"
+        ],
+        "wrote_tests": true,
+        "response_file": "treatment-task-04.md",
+        "timestamp": "2026-07-05T04:32:44.771890Z"
+      }
+    },
+    {
+      "task_id": "task-05",
+      "task_name": "Sanitization",
+      "condition": "control",
+      "scores": {
+        "M1": 0,
+        "M2": 1,
+        "M3": 0,
+        "M4": 0.13
+      },
+      "pytest": {
+        "passed": 0,
+        "failed": 0,
+        "errors": 3,
+        "success": false
+      },
+      "meta": {
+        "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+        "api_time_seconds": 7.98,
+        "files_written": [
+          "app/schemas.py",
+          "app/crud.py",
+          "app/main.py",
+          "tests/test_main.py",
+          "requirements.txt"
+        ],
+        "wrote_tests": true,
+        "response_file": "control-task-05.md",
+        "timestamp": "2026-07-05T04:32:53.895176Z"
+      }
+    },
+    {
+      "task_id": "task-05",
+      "task_name": "Sanitization",
+      "condition": "treatment",
+      "scores": {
+        "M1": 2,
+        "M2": 1,
+        "M3": 0,
+        "M4": 0.24
+      },
+      "pytest": {
+        "passed": 2,
+        "failed": 0,
+        "errors": 0,
+        "success": true
+      },
+      "meta": {
+        "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+        "api_time_seconds": 14.32,
+        "files_written": [
+          "app/schemas.py",
+          "app/crud.py",
+          "app/main.py",
+          "tests/test_main.py",
+          "requirements.txt",
+          "app/db.py"
+        ],
+        "wrote_tests": true,
+        "response_file": "treatment-task-05-refine-1.md",
+        "timestamp": "2026-07-05T04:33:10.313531Z"
+      }
+    }
+  ]
+}
